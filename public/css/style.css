@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+*{
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 0;
+   box-sizing: border-box;
+}
+
+
+.default{
+    display: flex;
+    align-items: center;
+}
+.default a{
+    text-decoration: none;
+    color: black;
+}
+
+.design{
+    font-size: 24px;
+    font-weight: bold;
+   
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.liste{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+   
+    
+}
+.matchs{
+    color: blue;
+    text-decoration: none;
+}
+.connect{
+    color: white;
+    background-color: blue;
+    padding: 7px;
+    border-radius: 5px;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    
+}
+.title{
+    justify-content: center;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bolder;
+}
+.parcours{
+    text-align: center;
+}
+.laliga{
+    font-weight: bold;
+    font-size: 30px;
+
+}
+.equipes{
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-top: 50px;
+    gap: 30px;
+}
+.détails {
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: auto;
+    text-decoration: none;
+    padding: 10px;
+}
+.barça{
+    border: 2px solid #D3D3D3;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 15px;
+}
+.profil{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
+    
+    
+} 
+.profil a{
+   text-align: center;
+   text-decoration: none;
+   margin-left: 20px;
+   margin-right: 20px;
+   
+   
+}
+.admin{
+    text-align: center;
+    margin: 60px 60px;
+   
+
+}
+.ce{
+    background-color: gold;
+    padding: 15px;
+    color: white;
+     border-radius: 15px;
+     font-weight: bold;
+     font-size: 20px;
+}
+.cj{
+    background-color: green;
+    padding: 15px;
+    color: white;
+     border-radius: 15px;
+     font-weight: bold;
+     font-size: 20px;
+}
+.cm{
+    background-color: rgb(212, 25, 25);
+    padding: 15px;
+    color: white;
+     border-radius: 15px;
+     font-weight: bold;
+     font-size: 20px;
+}
+.index {
+    color: white;
+    text-decoration: none;
+    margin: 30px 20px;
+    font-weight: bold;
+    font-size: 24px;
+    background-color:gold;
+    padding: 5px;
+    
+    border-radius: 20px;
+    gap: 20px;
+    display: inline-block; 
+   
+}
+.delete{
+    font-size: 24px;
+     margin: 30px 20px;
+    color: white;
+    font-weight: bold;
+    border: none;
+     background-color:gold;
+      padding: 5px;
+    border-radius: 20px;
+}
+.connexion{
+    
+    text-align: center;
+    background-color: aqua;
+    padding: 20px;
+   margin: 0px 500px;
+   border-radius: 20px;
+   
+    
+}
+.email{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 400px;
+}
+.connectme{
+    color: white;
+    background-color: blue;
+    padding: 7px;
+    border-radius: 5px;
+    text-decoration: none;
+   
+    border: none;
+    
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+.form {
+    width: 400px; 
+    padding: 20px;
+    background-color:white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    justify-content: center;
+    
+}
+.input{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+.enregistre{
+    border: none;
+    background-color: blue;
+    border-radius: 10px;
+    
+    color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    padding: 5px;
+}
+.divsubmit{
+justify-content: center;
+    text-align: center;
+    margin: 20px 0px;
+}
